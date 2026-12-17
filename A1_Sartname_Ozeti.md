@@ -94,11 +94,11 @@ Diğer temel kurallar:
 
 1. **15 metrede küçük açı hatası büyük sapma yaratır:** 15 m mesafede sadece 1 derecelik sapma yaklaşık 26 cm'ye denk geliyor. Dişli/redüktör boşluğu (backlash), kamera ile atış ekseni arasındaki ofset (paralaks) ve 0° sıfırlama hatası hesaba katılmazsa uzak menzilde balonu tutturmak zorlaşır.
 2. **Sadece "kırmızı renk bul" demek Aşama 3'te tuzak olur:** Aşama 3'te dost maket mavi ama altındaki balon yine kırmızı (*Madde 5.4*). Algılama kodu doğrudan kırmızı balona giderse dost hedefi vurup -10 ceza yer; önce üstteki maketin kırmızı/düşman olduğu doğrulanıp sonra altındaki balona yönelinmeli.
-3. **Acil durdurma yazılıma bırakılmamalı:** Kontrol kartı veya bilgisayar kilitlendiğinde sistemin gerçekten durması için E-Stop butonu motor ve ateşleme hattının gücünü donanımsal olarak (röle/kontaktör ile) kesmeli. Ayrıca açık alandaki ışık değişimi ve rüzgârda balonun sallanması testlerde mutlaka denenmeli.
+3. **Acil durdurma yazılıma bırakılmamalı:** Kontrol kartı veya bilgisayar kilitlendiğinde sistemin gerçekten durması için E-Stop butonu motor ve ateşleme hattının gücünü donanımsal olarak (röle/kontaktör ile) kesmeli. Ayrıca açık alandaki ışık değişimi ve rüzgarda balonun sallanması testlerde mutlaka denenmeli.
 
 ---
 
 ## Kaynaklar
 
-- TEKNOFEST 2026 Çelikkubbe Hava Savunma Sistemleri Yarışması Teknik Şartnamesi (`v1.5`, *Tablo 1* son satır `V1.4 - 23.06.2026`): https://cdn.teknofest.org/media/upload/userFormUpload/2026_%C5%9Eartname_TR_v1.5_Y0WSf.pdf (Erişim tarihi: 16.12.2026)
-- TEKNOFEST Resmî Web Sitesi: https://www.teknofest.org (Erişim tarihi: 16.12.2026)
+- TEKNOFEST 2026 Çelikkubbe Hava Savunma Sistemleri Yarışması Teknik Şartnamesi (`v1.5`, *Tablo 1* son satır `V1.4 - 23.06.2026`): [https://cdn.teknofest.org](https://cdn.teknofest.org/media/upload/userFormUpload/2026_%C5%9Eartname_TR_v1.5_Y0WSf.pdf) (Erişim tarihi: 16.12.2026)
+- TEKNOFEST Resmi Web Sitesi: [https://www.teknofest.org](https://www.teknofest.org) (Erişim tarihi: 16.12.2026)
